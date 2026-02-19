@@ -1,0 +1,72 @@
+*{
+/*デフォルトをリセット*/
+margin: 0px;
+padding: 0px;
+}
+body{
+margin: 0.2em 0.2em 0.2em 0.5em;
+min-height: 100vh;
+display: grid;
+grid-template: 
+"header"
+"main" 1fr
+"footer" 1fr;
+}
+
+/*デフォルトをリセット*/
+h1{
+    margin: 0.2em ;
+    text-align: center;
+    border: solid 3px #333333;
+    padding :0.1em;
+    border-radius: 0.5em;
+}
+
+/*記事や文章のタグ*/
+article{
+    padding: 0.5em;
+    background-color: #ffc;
+    border: solid 1px #333333;
+    border-radius: 0.5em;
+}
+
+main h2,h3{
+    border-bottom: solid 1px #333333;
+    padding-left: 1em;
+}
+
+main p{
+    margin-top: 1em;
+    margin-bottom: 0.5em;
+}
+
+main p strong.red{
+    color: red;
+}
+
+main p strong.blue{
+    color: blue;
+}
+
+main p strong.yellow{
+    color: yellow;
+}
+
+section.p1{
+    margin-top: 1em;
+    padding: 0.5em;
+    background-color: #ccf;
+    border: solid 1px #333333;
+    border-radius: 0.5em;
+}
+
+img{
+    max-width: 80%;
+    padding: 0;
+    margin: 0;
+}
+
+main p.bottom{
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
