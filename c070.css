@@ -10,7 +10,7 @@ display: grid;
 grid-template: 
 "header"
 "main" 1fr
-"footer" 1fr;
+"footer";
 }
 
 /*デフォルトをリセット*/
@@ -60,3 +60,134 @@ section.p1{
     border-radius: 0.5em;
 }
 
+header{
+    background-color: greenyellow;
+}
+.headerfront{
+   display: flex;
+   justify-content: space-between; 
+}
+
+header p.logo{
+  font-family: "Playwrite AT", cursive;
+  font-size: 2em;
+  padding-top: 10px;
+  text-decoration: underline;
+  color: blue;
+}
+
+header p.descA{
+    color:red;
+    font-size: 12px;
+}
+
+.headB{
+    margin-top: 30px;
+}
+
+#headbMenu li{
+    display: inline-block;
+    padding: 0.3em;
+}
+
+a.btn--orange {
+  color: #fff;
+  background-color: #eb6100;
+}
+
+a.btn--orange:hover {
+  color: #fff;
+  background: #f56500;
+}
+
+a.btn--shadow {
+  -webkit-box-shadow: 0 3px 5px rgba(0, 0, 0, 0.3);
+  box-shadow: 0 3px 5px rgba(0, 0, 0, 0.3);
+}
+
+a.btn--circle {
+  border-radius: 50%;
+  width: 100px;
+  height: 100px;
+  padding: 0;
+}
+
+.humberger{
+    position: relative;
+    margin-top: 3px;
+    margin-right: 10px;
+    height: 36px;
+    width: 36px;
+    background-color: #fff;
+    border: 2px solid#444;
+    border-radius: 4px;
+}
+
+.humberger span{
+    position: absolute;
+    left: 4px;
+    height: 4px;
+    width: 24px;
+    background-color: #444;
+    border-radius: 2px;
+}
+.humberger span:nth-of-type(1){
+    top: 4px;
+}
+.humberger span:nth-of-type(2){
+    top: 14px;
+}
+.humberger span:nth-of-type(3){
+    bottom: 4px;
+}
+
+.headback{
+    display: none;
+    background-color: aqua;
+}
+
+.headback ul{
+    display: flex;
+    justify-content: space-evenly;
+    padding-bottom: 1em; 
+}
+
+.headback li{
+    display: inline-flex;
+}
+
+.copy{
+    margin-top: 0.5em;
+    font-size: 11px;
+    text-align: center;
+    color: gray;
+}
+#bottomnavi {
+  margin-top: 0.2em; /* 上空白 */
+}
+
+#bottomnavi ul {
+  display: flex;
+  flex-direction: row; /* 横並び指定 */
+  justify-content: space-between; /* 左右にわける */
+  list-style: none; /* ポッチ消去 */
+  padding: 1em 0.5em; /* 上と右の余白 */
+  background-color: black; /* 背景色 */
+}
+
+#bottomnavi li a {
+  text-decoration: none; /* リンクのアンダーライン消去 */
+  color: #ffffff; /* 文字色 */
+  font-size: 18px; /* 文字の大きさ */
+}
+
+#bottomnavi li a:hover {
+  color: orange; /* カーソルあてた時の色 */
+}
+
+@media screen and (max-width: 767px) {
+    .headB{
+        display: none;
+    }
+    
+}

@@ -4,13 +4,55 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="sanitize.css" />
-    <link rel="stylesheet" href="c060.css" />
-    <title>headerの大枠作成</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playwrite+AT:ital,wght@0,100..400;1,100..400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="c070.css" />
+    <title>ハンバーガーメニュー作成</title>
 </head>
 <body>
     <header>
-        
-
+       <div class="headerfront">
+        <div class="headA">
+            <p class="logo">travelmemo</p>
+            <p class="descA">思い出記録</p>
+        </div>
+        <div class="headB">
+            <UL id="headbMenu">
+                <li>
+                    <a href="" class="btn btn--orange btn--circle btn--circle-a btn--shadow">右京区</a>
+                </li>
+                <li>
+                    <a href="" class="btn btn--orange btn--circle btn--circle-a btn--shadow">上京区</a>
+                </li>
+                <li>
+                    <a href="" class="btn btn--orange btn--circle btn--circle-a btn--shadow">左京区</a>
+                </li>
+            </UL>
+        </div>
+        <div class="headC">
+            <p>詳細</p>
+            <button type="button" class="humberger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+       </div> 
+       <div class="headback">
+        <p id="close">×閉じる</p>
+            <UL>
+                <li>
+                    <a href="https://zukan.pokemon.co.jp/?type%5B%5D=2&no_min=1&no_max=1025&sort_type=1">火</a>
+                </li>
+                <li>
+                    <a href="https://zukan.pokemon.co.jp/?type%5B%5D=3&no_min=1&no_max=1025&sort_type=1">水</a>
+                </li>
+                <li>
+                    <a href="https://zukan.pokemon.co.jp/?type%5B%5D=4&no_min=1&no_max=1025&sort_type=1">草</a>
+                </li>
+            </UL>
+       </div>
     </header>
     <main>
         <h1>京都府です</h1>
@@ -48,9 +90,27 @@
             <strong class="blue">写真を挿入する場所です</strong>
             </p>
             <img src="img/0218.png" alt="輝いています">
-
-        </section>
+        <div id="bottomnavi">
+                <ul>
+                <li>
+                    <a href="https://searchman.info/index.html">＜＜SearchManトップ</a>
+                </li>
+                <li>
+                    <a href="https://searchman.info/java_eclipse/1010.html"
+                    >Javaの環境構築＞＞</a
+                    >
+                </li>
+                </ul>
+            </div>
+                </section>
     </main>
-    <footer></footer>
+    <footer>
+        <div class="copy">
+            <p>© Copyright(c) 2024 travelmemo</p>
+
+        </div>
+    </footer>
+    <script src="jquery-3.5.1.min.js"></script>
+    <script src="humberger.js"></script>
 </body>
 </html>
